@@ -30,9 +30,9 @@ app.post('/addSchool', async (req, res) => {
     console.log("Received request to add school:", req.body);
     const { name, address, latitude, longitude } = req.body;
 
-    // if (!name || !address || isNaN(latitude) || isNaN(longitude)) {
-    //     return res.status(400).json({ error: 'Invalid input. Please provide all fields correctly.' });
-    
+     if (!name || !address || isNaN(latitude) || isNaN(longitude)) {
+        return res.status(400).json({ error: 'Invalid input. Please provide all fields correctly.' });
+    }
 
     try {
         const [result] = await db.query(

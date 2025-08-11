@@ -21,7 +21,7 @@
           "raw": "{\n    \"name\": \"KCC School\",\n    \"address\": \"Noida, India\",\n    \"latitude\": 28.6139,\n    \"longitude\": 77.2090\n}"
         },
         "url": {
-          "raw": "http://localhost:3000/addSchool",
+          "raw": "https://school-api-1-ti21.onrender.com/addSchool",
           "protocol": "http",
           "host": [
             "localhost"
@@ -40,7 +40,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "http://localhost:3000/listSchools?latitude=28.6&longitude=77.2",
+          "raw": "https://school-api-1-ti21.onrender.com/listSchools?latitude=28.6&longitude=77.2",
           "protocol": "http",
           "host": [
             "localhost"
